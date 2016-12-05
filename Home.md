@@ -3,5 +3,6 @@
 CaSA is an open source software implemented with java language that provides a full-fledged user interface allowing biologists to easily manipulate a large amount of calcium signals, tune peak detection parameters for each signal, examine detected peaks/nadirs of calcium signals and access the quantified descriptors of calcium spikes in the form of an excel or text file.
 
 * Simple to install: Installing CaSA requiers Java SE Runtime Environment (JRE) 8 or later.
-* User-friendly graphical user interface
-*
+* User-friendly graphical user interface.
+* Fast, easy and precisely extracting calcium signal features. 
+* Support output files *.txt, *.xls, *.dat and *.csv. 
