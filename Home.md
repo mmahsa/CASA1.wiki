@@ -8,4 +8,5 @@ CaSA is an open source software implemented with java language that provides a f
 * Support output files *.txt, *.xls, *.dat and *.csv. 
 * CaSA can be installed on the Mac, Windows XP, Windows 7 and Windows Server 64-bit version.
 
-## `sg`sdg`h
+#License and citation
+CaSA is open source or, more specifically, free software. It is distributed under the terms of the GNU General Public License(LGPL), which permits use in proprietary applications.
