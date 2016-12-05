@@ -10,4 +10,5 @@ CaSA is an open source software implemented with java language that provides a f
 
 #License and citation
 CaSA is open source or, more specifically, free software. It is distributed under the terms of the GNU General Public License (LGPL), which permits use in proprietary applications.
+
 If you use (parts of) this software in your research, we kindly ask you to cite our publication: 
