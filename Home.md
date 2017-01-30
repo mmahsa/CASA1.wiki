@@ -19,5 +19,5 @@ If you use (parts of) this software in your research, we kindly ask you to cite 
 CaSA is available for download for windows operation systems on [CaSA](https://github.com/mmahsa/CASA1/blob/master/CASA.jar)
 
 #How do I get started?
-* Get CaSA from the  page
+* Get CaSA from the [CaSA](https://github.com/mmahsa/CASA1/blob/master/CASA.jar) page
 * Read the Getting started tutorial.
