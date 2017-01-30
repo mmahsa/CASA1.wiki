@@ -39,3 +39,7 @@ After fining peaks and nadir of a signal, the average of the spike widths, the s
 
 By loading signals, all signals are plotted in the tools and user can go through the signals by next, previous, first and last buttons. 
 After finding peaks and nadirs of each signal, CaSA plots the Interspike intervals (ISIs) over time of each peak. This plots indicates the distribution of ISIs during the time.
+
+**Standard deviation of ISIs (SD) over average of ISIs (Tav)**
+***
+![alt text](https://github.com/mmahsa/CASA1/blob/master/f5.png)
