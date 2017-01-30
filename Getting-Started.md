@@ -12,8 +12,12 @@ After copying the files, double click on the CaSA.jar file in mac or CaSA.exe fi
 
 For opening a series of signals belong to one experiment you should follow these instruction:
 1. Browse the folder which contains all files of your signals. Please note that CaSA can open just files the .xls, .txt, .csv, .dat extension. The text files should be delimited by ',' or tab separator.
+
 2. Enter the part of the file name which is common between all files that you intend to open.
+
 3. Enter the common string among the column header names that contain the intensities of calcium signals.
-4. Enter the number of column that contains the time of calcium signals. If the time column contains the frame number of the observed intensities instead of the real acquisition times, user can enter the time difference between two consecutive images in the specified input field of CaSA. Then CaSA computes the time of each sample by multiplying the frame number and the time difference between two consecutive images. 
-5. Identify the names of treatments during the imaging, if there is any one.
-6. Load signals in the CaSA by clicking on the "open experiment" button.
+4. Enter the number of column that contains the time of calcium signals. 
+5. If the time column contains the frame number of the observed intensities instead of the real acquisition times, user can enter the time difference between two consecutive images in the specified input field of CaSA. Then CaSA computes the time of each sample by multiplying the frame number and the time difference between two consecutive images. 
+6. Identify the names of treatments during the imaging, if there is any one.
+7. Load signals in the CaSA by clicking on the "open experiment" button.
+
