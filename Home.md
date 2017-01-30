@@ -24,3 +24,6 @@ The source code of CaSA is written in NetBeans 8.0.1 and can be downloaded here.
 
 #How do I get started?
 * Read the Getting started tutorial.
+
+#Contact
+If you need more information, please contact with mahsa.moein@uni.lu or alexander.skupin@uni.lu
