@@ -28,3 +28,6 @@ The length of a signal can be edited by the Edit panel. In this panel you identi
 
 **The Peak Detection Panel**
 ***
+![alt text](https://github.com/mmahsa/CASA1/blob/master/f3.png)
+
+Using this panel, you can find peaks and nadirs of each signal. The user must identify how much percent of the maximum amplitude of the signal should be considered as the threshold value. The data points more than threshold value are indicated as the signal peaks. User can find peaks and nadirs of all signals by checking "apply to all" check box. 
