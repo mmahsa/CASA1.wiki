@@ -43,3 +43,5 @@ After finding peaks and nadirs of each signal, CaSA plots the Interspike interva
 **Standard deviation of ISIs (SD) over average of ISIs (Tav)**
 ***
 ![alt text](https://github.com/mmahsa/CASA1/blob/master/f5.png)
+
+After detecting peaks of signals, CaSA is able to plot the standard devotion of ISIs over Tav. This plot shows the linear relation between SD and Tav. CaSA fits a linear line to the data points and shows the slope, intercept, root mean square error of the fit and also the population average of Tav. User is able to filter the data points on the base of number of peaks in each signal. The signals which have less than defined number of peaks will be removed from the data points by clicking on the "Filter signals" button.
