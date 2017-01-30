@@ -22,3 +22,6 @@ For opening a series of signals belong to one experiment you should follow these
 
 **The Edit Panel**
 ***
+![alt text](https://github.com/mmahsa/CASA1/blob/master/f2.png)
+
+The length of a signal can be edited by the Edit panel. In this panel you identify the beginning and the ending of the signal and then by pressing the Edit button, signal will be edited. The Reset button, resets the signal to the initial signal and ignore all changes. By checking "apply to all" all changes will be applied on the all signals.
