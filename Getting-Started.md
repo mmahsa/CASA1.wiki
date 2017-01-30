@@ -1,6 +1,6 @@
 **Installation**
 ***
-First you should install CaSA. Running CaSA requires installing Java Runtime Environment (JRE) version 1.8.0. We have tested CASA on Mac, Windows XP, 7 and Server 64- bit version. 
+First you should install CaSA. Running CaSA requires installing Java Runtime Environment (JRE) version 1.8.0. We have tested CaSA on Mac, Windows XP, 7 and Server 64- bit version. 
 * CaSA for windows operating systems is available here.
 * CaSA for Mac systems is available here. 
 
