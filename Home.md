@@ -17,3 +17,7 @@ If you use (parts of) this software in your research, we kindly ask you to cite 
 
 #Download
 CaSA is available for download for windows operation systems on
+
+#How do I get started?
+* Get CaSA from the  page
+* Read the Getting started tutorial.
