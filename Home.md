@@ -18,6 +18,10 @@ If you use (parts of) this software in your research, we kindly ask you to cite 
 #Download
 CaSA is available for download for windows operation systems on [CaSA](https://github.com/mmahsa/CASA1/blob/master/CASA.jar)
 
+CaSA is available for download for Mac operation systems on 
+
+The source code of CaSA is written in NetBeans 8.0.1 and can be downloaded here.
+
 #How do I get started?
 * Get CaSA from the [CaSA](https://github.com/mmahsa/CASA1/blob/master/CASA.jar) page
 * Read the Getting started tutorial.
