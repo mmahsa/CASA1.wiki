@@ -16,7 +16,7 @@ CaSA is open source or, more specifically, free software. It is distributed unde
 If you use (parts of) this software in your research, we kindly ask you to cite our publication: 
 
 #Download
-CaSA is available for download for windows operation systems on
+CaSA is available for download for windows operation systems on [CaSA](https://github.com/mmahsa/CASA1/blob/master/CASA.jar)
 
 #How do I get started?
 * Get CaSA from the  page
