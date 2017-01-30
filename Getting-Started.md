@@ -8,4 +8,4 @@ After copying the files, double click on the CaSA.jar file in mac or CaSA.exe fi
 
 **The Main window**
 ***
-![alt text](https://github.com/mmahsa/CASA1/blob/master/form.jpg)
+![alt text](https://github.com/mmahsa/CASA1/blob/master/f1.png)
