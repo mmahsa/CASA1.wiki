@@ -30,4 +30,12 @@ The length of a signal can be edited by the Edit panel. In this panel you identi
 ***
 ![alt text](https://github.com/mmahsa/CASA1/blob/master/f3.png)
 
-Using this panel, you can find peaks and nadirs of each signal. The user must identify how much percent of the maximum amplitude of the signal should be considered as the threshold value. The data points more than threshold value are indicated as the signal peaks. User can find peaks and nadirs of all signals by checking "apply to all" check box. 
+Using this panel, you can find peaks and nadirs of each signal. The user must identify how much percent of the maximum amplitude of the signal should be considered as the threshold value. The data points more than threshold value are indicated as the signal peaks. User can find peaks and nadirs of all signals by checking "apply to all" check box.
+After fining peaks and nadir of a signal, the average of the spike widths, the standard deviation of the spike widths, the average of amplitudes and the standard deviation of amplitudes of the signal are computed and shown in the following panel.
+
+**The Signal Plot and Interspike Interval over Time**
+***
+![alt text](https://github.com/mmahsa/CASA1/blob/master/f4.png)
+
+By loading signals, all signals are plotted in the tools and user can go through the signals by next, previous, first and last buttons. 
+After finding peaks and nadirs of each signal, CaSA plots the Interspike intervals (ISIs) over time of each peak. This plots indicates the distribution of ISIs during the time.
