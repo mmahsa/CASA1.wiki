@@ -4,4 +4,4 @@ First you should install CaSA. Running CaSA requires installing Java Runtime Env
 * CaSA for windows operating systems is available here.
 * CaSA for Mac systems is available here. 
 
-After copying the files, double click on the CaSA.jar file in mac or CaSA.exe file in windows which will serve you the the first form of the tools. If double click command did not open the software, you can open the software by command line. First, go to the directory which CaSA.jar file exists and then type the command: java -jar CaSA.jar
+After copying the files, double click on the CaSA.jar file in mac or CaSA.exe file in windows which will serve you the the first form of the tool. If double click command did not open the software, you can open the software by command line. First, go to the directory which CaSA.jar file exists and then type the command: java -jar CaSA.jar
