@@ -6,7 +6,7 @@ First you should install CaSA. Running CaSA requires installing Java Runtime Env
 
 After copying the files, double click on the CaSA.jar file in mac or CaSA.exe file in windows which will serve you the the first form of the tool. If double click command did not open the software, you can open the software by command line. First, go to the directory which CaSA.jar file exists and then type the command: java -jar CaSA.jar
 
-**The Main window**
+**The Main Window**
 ***
 ![alt text](https://github.com/mmahsa/CASA1/blob/master/f1.png)
 
@@ -20,3 +20,5 @@ For opening a series of signals belong to one experiment you should follow these
 6. Identify the names of treatments during the imaging, if there is any one.
 7. Load signals in the CaSA by clicking on the "open experiment" button.
 
+**The Edit Panel**
+***
